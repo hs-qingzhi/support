@@ -1,142 +1,60 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知言 使用條款</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.75;
-            color: #2A241D;
-            background: #EDE6DA;
-            min-height: 100vh;
-            padding: 32px 16px;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #F6F1E8;
-            border-radius: 14px;
-            box-shadow: 0 10px 32px rgba(42, 36, 29, 0.13);
-            overflow: hidden;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #3A2C1F 0%, #1C1815 100%);
-            color: #EDE4D6;
-            padding: 36px 28px 30px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .header::before {
-            content: '「';
-            position: absolute;
-            top: -28px; left: 10px;
-            font-size: 9rem;
-            line-height: 1;
-            color: #D08A57;
-            opacity: 0.13;
-            pointer-events: none;
-        }
-
-        .header h1 {
-            font-size: 1.65rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            margin-bottom: 8px;
-            position: relative;
-            z-index: 1;
-            color: #EDE4D6;
-        }
-
-        .header .subtitle {
-            font-size: 0.95rem;
-            opacity: 0.75;
-            position: relative;
-            z-index: 1;
-        }
-
-        .content { padding: 30px 28px 36px; }
-
-        .update-date {
-            font-size: 0.9rem;
-            color: #6B6055;
-            margin-bottom: 24px;
-        }
-
-        .section { margin-bottom: 26px; }
-
-        .section h2 {
-            font-size: 1.08rem;
-            font-weight: 600;
-            color: #965632;
-            margin-bottom: 8px;
-        }
-
-        .section p { margin-bottom: 10px; }
-        .section p:last-child { margin-bottom: 0; }
-
-        strong { font-weight: 600; color: #2A241D; }
-        a { color: #965632; }
-
-        @media (max-width: 520px) {
-            body { padding: 16px 10px; }
-            .content { padding: 24px 18px 28px; }
-            .header { padding: 28px 20px 24px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知言 使用條款</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 32px 20px 64px; background: #EDE4D3; color: #1E1711; font-family: "PingFang TC", -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; }
+  main { max-width: 720px; margin: 0 auto; background: #FCF8F0; border: 1px solid rgba(30,23,17,0.10); border-radius: 20px; padding: 34px 28px; box-shadow: 0 10px 28px rgba(30,23,17,0.06); }
+  .seal { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #A63623; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 10px; }
+  .seal::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #A63623; display: inline-block; }
+  h1 { font-family: "Songti TC", "STSong", serif; font-size: 27px; font-weight: 600; margin: 0 0 10px; letter-spacing: 0.02em; }
+  .meta { font-size: 13px; color: #625446; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid rgba(30,23,17,0.10); }
+  h2 { font-size: 16px; font-weight: 600; margin: 26px 0 8px; color: #A63623; }
+  p { margin: 0 0 12px; font-size: 15px; }
+  strong { font-weight: 600; }
+  a { color: #A63623; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16120E; color: #F4EDE0; }
+    main { background: #251E17; border-color: rgba(244,237,224,0.12); box-shadow: none; }
+    .meta { color: #A89A88; border-bottom-color: rgba(244,237,224,0.12); }
+    .seal, h2, a { color: #DB825B; }
+    .seal::before { background: #DB825B; }
+  }
+</style>
 </head>
 <body>
-<div class="container">
-    <div class="header">
-        <h1>知言 使用條款</h1>
-        <div class="subtitle">買斷制 · 不訂閱</div>
-    </div>
-    <div class="content">
-        <div class="update-date">更新日期：2026 年 8 月</div>
+<main>
+  <div class="seal">知言 · 使用條款</div>
+  <h1>知言 使用條款</h1>
+  <div class="meta">更新日期：2026 年 12 月 23 日 · 營運主體：衡水青智科技有限公司</div>
 
-        <div class="section">
-            <h2>一、關於知言</h2>
-            <p>知言是一本隨身的話術手冊,給你在難開口的場面裡提供一個參考說法,並告訴你它為什麼這麼說、什麼時候不該用。</p>
-            <p>它<strong>不提供心理、法律、醫療或任何專業諮詢服務</strong>,也不能替代有資質的專業人士。話術是否合適、要不要發出去,由你結合自己的處境判斷。</p>
-        </div>
+  <h2>一、服務定位與使用邊界</h2>
+  <p>知言是一款面向日常職場、社交與親密關係溝通場景的參考話術與溝通心法工具，提供實景對話沙盤、地雷提示、追問推演及宣紙回應卡等輔助能力。</p>
+  <p>知言<strong>不提供心理諮商、法律意見、醫療建議或任何專業執業服務</strong>，亦不能替代有資質的專業人士。所有參考話術與解析均需結合你自身的真實處境獨立判斷後決定是否採用，溝通行為及相應結果由你自行評估。</p>
 
-        <div class="section">
-            <h2>二、按現狀提供</h2>
-            <p>我們會盡力讓知言穩定好用,但應用按「現狀」提供。你的收藏儲存在裝置本地,解除安裝或更換裝置會一併清除,這一點請你知悉。</p>
-        </div>
+  <h2>二、產品維護與持續優化</h2>
+  <p>我們會持續維護並優化知言的穩定性、介面體驗與內容品質。在不無故削減你已購買標準話術庫核心權益的前提下，我們可以根據產品演進對介面互動、排期節奏或部分內容表達進行修訂與優化。</p>
+  <p>你的收藏與提醒設定預設儲存在目前裝置本機，解除安裝應用或更換裝置可能會導致本機記錄清除，請你知悉。</p>
 
-        <div class="section">
-            <h2>三、購買條款</h2>
-            <p>知言只有一檔:<strong>一次性買斷,永久有效</strong>。</p>
-            <p><strong>沒有自動續費,沒有訂閱</strong>,不會到期後再扣你的錢 —— 也因此不存在「如何取消訂閱」這回事,沒有需要取消的東西。</p>
-            <p>確認購買後,將透過你的 App Store 賬戶付款。具體價格以購買頁展示為準,會按你所在地區折算。</p>
-            <p>換新裝置或重灌後,用同一個 Apple ID 在「我的 - 恢復購買」即可恢復,不需要再付一次。</p>
-            <p>退款由 Apple 處理,可透過 Apple 的「報告問題」頁面申請。</p>
-        </div>
+  <h2>三、購買條款與權益範圍</h2>
+  <p>知言提供一次性非消耗型買斷內購，<strong>無訂閱、無自動續費</strong>，不會到期再次扣費。有效購買記錄對應的標準話術庫權益不設使用期限（若發生退款或交易撤銷，相應權益按 Apple App Store 規則失效）。具體價格與目前可解鎖範圍以 App Store 及應用內付費頁展示為準。</p>
+  <p>一次性買斷用於解鎖目前完整標準話術庫（包含全部分寸檔位、全部常見地雷與追問推演）以及本買斷版後續如有發布的標準庫常規擴充；不含未來若另行推出的獨立功能模組、獨立拓展包或獨立加值服務（屆時如推出將單獨明示，且不影響你已購標準庫權益）。</p>
+  <p>確認購買後，付款將透過你的 Apple App Store 帳戶完成。換新裝置或重新安裝後，請使用原購買 Apple ID 保持聯網，在「我的 → 恢復購買」或付費頁點選「恢復購買」，系統將核驗有效購買記錄；如遇異常可透過支援管道聯絡我們協助排查。</p>
+  <p>交易扣款、收據與退款申請由 Apple 按 App Store 規則處理，你可透過 Apple 官方 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">回報問題頁面</a> 提交申請；產品功能支援與依法應承擔的售後服務責任由開發者衡水青智科技有限公司承擔。</p>
 
-        <div class="section">
-            <h2>四、內容使用</h2>
-            <p>知言中的話術文字與設計僅供你個人使用。你可以在日常溝通裡自由使用這些說法,但請勿整體複製、傳播,或用於製作同類產品及其它商業用途。</p>
-        </div>
+  <h2>四、智慧財產權與合理使用</h2>
+  <p>知言中依法享有智慧財產權的原創內容、編排體系、視覺設計、客製化圖示及宣紙回應卡版式均受法律保護，僅供個人非商業學習與日常溝通使用。你可以分享透過應用內功能匯出的宣紙回應卡，但不得對應用內容進行批次擷取、整體複製、二次打包散布，或用於製作同類競品及其他商業用途。</p>
 
-        <div class="section">
-            <h2>五、標準許可協議</h2>
-            <p>本應用同時適用 Apple 的標準終端使用者許可協議(EULA):<br>
-            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
-        </div>
+  <h2>五、責任限制</h2>
+  <p>由於溝通效果高度依賴具體對象、關係背景與現場語境，在適用法律允許的最大範圍內，我們不對你自行採用參考話術所產生的溝通效果或間接損失作出保證或承擔額外賠償責任。本條<strong>不免除因故意、重大過失或造成人身損害等依法不可免責的責任</strong>，且<strong>不影響適用法律法規賦予消費者的強制性保護權利</strong>。</p>
 
-        <div class="section">
-            <h2>六、條款更新</h2>
-            <p>我們可能不時更新本條款,更新後繼續使用即視為接受。</p>
-        </div>
-    </div>
-</div>
+  <h2>六、標準授權協議與條款變更</h2>
+  <p>本應用同時適用 Apple 標準最終使用者授權協議（EULA）：<br>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+  <p>我們可能隨產品演進修訂本條款並更新頁面頂部日期。若修訂涉及使用者核心權益的重大變更，我們將透過應用內提示或本頁顯著方式告知，並在適用法律要求時重新徵得你的同意。如需協助，請造訪 <a href="https://hs-qingzhi.github.io/support/eqtalk_support_hants.html">知言技術支援頁</a>。</p>
+</main>
 </body>
 </html>

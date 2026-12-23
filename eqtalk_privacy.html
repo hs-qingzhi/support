@@ -1,178 +1,94 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知言 隐私政策</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.75;
-            color: #2A241D;
-            background: #EDE6DA;
-            min-height: 100vh;
-            padding: 32px 16px;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #F6F1E8;
-            border-radius: 14px;
-            box-shadow: 0 10px 32px rgba(42, 36, 29, 0.13);
-            overflow: hidden;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #3A2C1F 0%, #1C1815 100%);
-            color: #EDE4D6;
-            padding: 36px 28px 30px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .header::before {
-            content: '「';
-            position: absolute;
-            top: -28px; left: 10px;
-            font-size: 9rem;
-            line-height: 1;
-            color: #D08A57;
-            opacity: 0.13;
-            pointer-events: none;
-        }
-
-        .header h1 {
-            font-size: 1.65rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            margin-bottom: 8px;
-            position: relative;
-            z-index: 1;
-            color: #EDE4D6;
-        }
-
-        .header .subtitle {
-            font-size: 0.95rem;
-            opacity: 0.75;
-            position: relative;
-            z-index: 1;
-        }
-
-        .content { padding: 30px 28px 36px; }
-
-        .update-date {
-            font-size: 0.9rem;
-            color: #6B6055;
-            margin-bottom: 24px;
-        }
-
-        .section { margin-bottom: 26px; }
-
-        .section h2 {
-            font-size: 1.08rem;
-            font-weight: 600;
-            color: #965632;
-            margin-bottom: 8px;
-        }
-
-        .section p { margin-bottom: 10px; }
-        .section p:last-child { margin-bottom: 0; }
-
-        strong { font-weight: 600; color: #2A241D; }
-        a { color: #965632; }
-
-        @media (max-width: 520px) {
-            body { padding: 16px 10px; }
-            .content { padding: 24px 18px 28px; }
-            .header { padding: 28px 20px 24px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知言 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 32px 20px 64px; background: #EDE4D3; color: #1E1711; font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; }
+  main { max-width: 720px; margin: 0 auto; background: #FCF8F0; border: 1px solid rgba(30,23,17,0.10); border-radius: 20px; padding: 34px 28px; box-shadow: 0 10px 28px rgba(30,23,17,0.06); }
+  .seal { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #A63623; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 10px; }
+  .seal::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #A63623; display: inline-block; }
+  h1 { font-family: "Songti SC", "STSong", serif; font-size: 27px; font-weight: 600; margin: 0 0 10px; letter-spacing: 0.02em; }
+  .meta { font-size: 13px; color: #625446; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid rgba(30,23,17,0.10); }
+  h2 { font-size: 16px; font-weight: 600; margin: 26px 0 8px; color: #A63623; }
+  p { margin: 0 0 12px; font-size: 15px; }
+  ul { margin: 0 0 14px; padding-left: 20px; font-size: 15px; }
+  li { margin-bottom: 6px; }
+  strong { font-weight: 600; }
+  a { color: #A63623; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16120E; color: #F4EDE0; }
+    main { background: #251E17; border-color: rgba(244,237,224,0.12); box-shadow: none; }
+    .meta { color: #A89A88; border-bottom-color: rgba(244,237,224,0.12); }
+    .seal, h2, a { color: #DB825B; }
+    .seal::before { background: #DB825B; }
+  }
+</style>
 </head>
 <body>
-<div class="container">
-    <div class="header">
-        <h1>知言 隐私政策</h1>
-        <div class="subtitle">买断制 · 除你主动提交的反馈外,不收集能识别你身份的信息</div>
-    </div>
-    <div class="content">
-        <div class="update-date">更新日期：2026 年 12 月 5 日</div>
+<main>
+  <div class="seal">知言 · 隐私政策</div>
+  <h1>知言 隐私政策</h1>
+  <div class="meta">更新日期：2026 年 12 月 23 日 · 个人信息处理者：衡水青智科技有限公司</div>
 
-        <p>知言是一本随身的话术手册。它不需要知道你是谁:除了你在反馈里主动写给我们的,我们不收集任何能识别你身份的信息,也不读你的聊天记录。</p>
-        <p>会离开你设备的只有两类:<strong>你在「反馈与联系」里主动写给我们的内容</strong>(第七节);以及<strong>你同意后由友盟 SDK 采集的匿名使用与设备信息</strong>,用于统计和发送推送(第八节;可以不同意,也可以随时关闭)。除此之外,应用不向任何服务器发送东西。</p>
+  <p>知言由<strong>衡水青智科技有限公司</strong>提供，是一款无需注册账号、本机优先的中文沟通回应参考应用。除你主动使用「反馈与联系」功能产生的信息外，我们不收集姓名、手机号等直接识别你个人身份的信息，也不读取你的聊天记录。</p>
+  <p>会离开你设备的数据分为两类：<strong>你主动进入并使用「反馈与联系」功能产生的数据</strong>（第七节）；以及<strong>在你明确同意后，由友盟 SDK 采集的去标识化设备与使用信息</strong>，用于产品统计和推送（第八节；可拒绝且不影响核心功能使用，之后可随时关闭）。</p>
 
-        <div class="section">
-            <h2>一、我们存了什么</h2>
-            <p>你的收藏和每日提醒设置<strong>只保存在你自己的设备上</strong>,不会上传到任何服务器。收藏里存的是条目编号。(你同意统计后,打开了哪个情境、复制了哪条话术会作为匿名统计事件上报 —— 条目编号、语气这类字段,不与你的身份关联,详见第八节。)</p>
-            <p>卸载应用即全部清除。我们这里没有你的副本。</p>
-        </div>
+  <h2>一、本机存储与系统级本地能力</h2>
+  <ul>
+    <li><strong>收藏与设置</strong>：你的收藏条目编号、排序筛选偏好与每日提醒设置默认保存在当前设备本地，卸载应用即随设备清除。</li>
+    <li><strong>主屏幕小组件（App Group 本地共享）</strong>：当你打开应用时，应用仅将符合桌面展示条件的当日精选公开条目以只读 JSON 写入本机 App Group 共享容器，供桌面小组件展示，不上传至任何服务器。</li>
+    <li><strong>系统下拉检索（CoreSpotlight）与快捷指令（App Intents）</strong>：仅在设备本地索引公开情境的标题、触发语与检索词（不索引你输入的搜索原文、剪贴板内容或未解锁话术正文），全程在设备端完成。</li>
+    <li><strong>离线宣纸回应卡</strong>：图卡渲染在设备本地完成，导出时仅渲染原始通用模板、自动隐藏你在【】中填写的私密细节；图片去向完全由你在系统分享面板中自行决定。</li>
+  </ul>
 
-        <div class="section">
-            <h2>二、我们不收集什么</h2>
-            <p>我们不收集你的姓名、手机号、通讯录、短信、相册、精确位置,不读取也不上传你的聊天记录。(友盟会按网络地址推断省 / 市一级的大致地区,用于地域分布报表,详见第八节。)</p>
-            <p>邮箱或微信号只有一种情况会到我们这里:<strong>你自己在反馈表单里填了它</strong>(该栏选填,留空一样能提交)。</p>
-            <p><strong>我们集成的第三方 SDK 只有友盟统计与推送</strong>,在你同意后采集匿名的使用与设备信息,不用于广告追踪,详见第八节。没有广告 SDK,没有崩溃上报。应用不申请通讯录和短信权限,也不需要键盘的「完全访问权限」。</p>
-        </div>
+  <h2>二、我们不收集什么</h2>
+  <p>我们不收集你的姓名、手机号、通讯录、短信、精确位置，不读取也不上传你的聊天记录，也不上报你的搜索原文与字数。（友盟统计会依据网络地址推断省/市一级的大致地域分布报表，见第八节。）</p>
+  <p>知言不是第三方输入法，不申请键盘「完全访问」权限，无广告 SDK，无崩溃上报，也不进行跨应用广告追踪。仅当你主动打开并使用「反馈与联系」功能（包含选图/拍照或提交反馈）时，相关反馈数据才会按第七节说明发送至反馈服务。</p>
 
-        <div class="section">
-            <h2>三、购买相关</h2>
-            <p>知言只有一档一次性买断,没有订阅。支付由 Apple 处理,我们看不到你的支付信息。</p>
-            <p>会员状态以 Apple 的 StoreKit 判定,并缓存在你自己的设备上 —— <strong>我们没有自建的验票服务器</strong>,购买凭证不会离开你的设备。你同意统计后,购买或恢复购买是否成功、以及你是否已买断,会作为匿名统计事件上报(第八节),不含订单号、支付信息或身份。</p>
-        </div>
+  <h2>三、购买与权益核验</h2>
+  <p>知言提供一次性非消耗型买断，无订阅与自动续费。付款由 Apple App Store 处理，我们无法读取你的银行卡或支付账号信息。购买状态与权益通过 Apple StoreKit 核验并在本机缓存以便离线使用，我们不在自有服务器上收集或保存你的支付凭证或订单号。</p>
+  <p>在你同意统计后，购买/恢复结果及当前是否已买断的状态会作为去标识化统计事件上报（不含订单号、支付信息或直接个人身份信息）。</p>
 
-        <div class="section">
-            <h2>四、通知</h2>
-            <p>每日一句是设备本地通知,由你主动开启。内容本来就在你的设备上,不经过任何服务器;你同意统计后,点开它这件事会作为匿名统计事件上报(第八节)。</p>
-            <p>此外我们可能通过友盟推送向你发送少量提醒(例如很久没打开时的一句话术)。这需要采集设备推送标识,详见第八节。你可以随时在系统设置里关闭通知,也可以在应用「我的」页关闭「使用统计与推送」;每日一句是本地通知,不受这个开关影响。</p>
-        </div>
+  <h2>四、通知与提醒</h2>
+  <p>每日提醒为设备本地通知，由你主动开启并设定时间，内容在设备本地调度，不经过外部服务器；同意统计后，点开通知的行为会作为去标识化统计事件上报。</p>
+  <p>在你同时<strong>同意「使用统计与推送」且开启每日提醒</strong>（并获得系统通知授权）后，应用才会注册友盟远程推送（U-Push）以发送少量产品提醒。你可以随时在应用内「我的 → 使用统计与推送」关闭远程推送与统计，<strong>仅关闭应用内该开关不会影响本地每日提醒</strong>；但如果你在 iOS 系统「设置 → 通知 → 知言」关闭通知权限，系统将同时停用远程推送与本地每日提醒。</p>
 
-        <div class="section">
-            <h2>五、内容更新</h2>
-            <p>应用会定期从我们的服务器(hs-qingzhi.com)下载话术内容更新。<strong>这个请求不携带任何身份信息</strong> —— 没有账号、没有设备标识、也不包含你在应用里做过什么。</p>
-            <p><strong>我们没有为这个请求保留访问日志</strong>,也不用它做任何统计。拉取失败时应用会静默沿用已有内容,不影响使用。</p>
-        </div>
+  <h2>五、话术内容更新</h2>
+  <p>应用会定期通过 HTTPS 从我们的内容分发服务（hs-qingzhi.com）以只读方式获取最新话术内容包。该请求不携带账号、设备标识或个人使用记录；拉取失败时应用会静默沿用本地内容，不影响离线使用。</p>
 
-        <div class="section">
-            <h2>六、你的数据归你</h2>
-            <p>收藏和设置在你的设备上,卸载即清除,我们这里没有副本。</p>
-            <p>我们能对应到你本人的,只有你提交过的反馈。<strong>你可以在反馈页里一键删除自己的全部反馈</strong> —— 删除即从我们的服务器移除,不保留备份供我们查看。</p>
-            <p>友盟那边的统计数据是匿名的,我们看到的是汇总报表,无法从中找回某一个人;如需行使查询、更正或删除的权利,可向我们(第七节的邮箱)或友盟(第八节)提出。</p>
-        </div>
+  <h2>六、存储期限、删除与未成年人保护</h2>
+  <ul>
+    <li><strong>存储期限</strong>：本地收藏与设置保存在你的设备中，直至你手动清理或卸载应用；反馈文本与图片存储在阿里云（中国境内），原则上按反馈页《反馈须知》约定保留约 12 个月或随用户主动删除按清理流程处理；去标识化统计数据按友盟统计服务留存规则保存。</li>
+    <li><strong>删除与备份说明</strong>：你在「反馈与联系」页面点击「删除我的全部反馈」后，在线记录将停止展示与访问；已上传图片附件将进入清理队列异步移除，系统容灾备份及依法需留存的日志将在备份周期届满或法定期限届满后删除或匿名化处理。</li>
+    <li><strong>未成年人保护</strong>：我们不主动面向未满 14 周岁儿童定向收集个人信息。如未满 14 周岁儿童需在反馈渠道提交信息，应在监护人阅读本政策并明确同意后进行；如监护人发现儿童未经同意提交了个人信息，可通过第七节联系渠道核验后要求删除。</li>
+  </ul>
 
-        <div class="section">
-            <h2>七、反馈与联系</h2>
-            <p>应用内「我的 - 反馈与联系」是一个提交表单。你按「提交」之后,下面这些会发到我们的服务器:</p>
-            <ul>
-                <li>你写的<strong>反馈正文</strong>,以及你选择附上的<strong>图片</strong>(最多 3 张,由你从相册里挑选)</li>
-                <li><strong>选填</strong>的邮箱或微信号 —— 只是为了能回复你,不填也能提交</li>
-                <li>一个<strong>随机生成的匿名标识</strong>,以及应用版本号、界面语言、系统平台这类粗粒度环境信息</li>
-            </ul>
-            <p>那个匿名标识只用于让你在应用里读回自己提过的反馈和我们的回复。<strong>它不包含、也无法还原你的设备信息或身份</strong>,我们不用它做统计、画像或广告,也不与任何第三方数据关联。</p>
-            <p><strong>不提交反馈,以上数据一条都不会产生。</strong>你可以随时在反馈页里删除自己的全部反馈。</p>
-            <p>也可以绕开应用,直接写信到 <a href="mailto:1558406139@qq.com">1558406139@qq.com</a>。</p>
-        </div>
+  <h2>七、反馈与联系（三阶段数据处理说明）</h2>
+  <p>应用内「我的 → 反馈与联系」为可选工单渠道，其数据处理按你实际操作分为三个阶段：</p>
+  <ul>
+    <li><strong>1. 打开反馈页面</strong>：应用会在本机生成一个随机持久的反馈标识（与设备账号无关，仅用于让你查看自己提交的工单与回复），并携带该标识、应用版本、界面语言与平台信息向反馈服务拉取历史工单与图片上传开关配置。</li>
+    <li><strong>2. 选择图片或拍照附加（选填，最多 3 张）</strong>：当你选定相册图片或使用相机拍好并选用照片时（相机权限仅在你选择拍照时请求），图片会在提交前先压缩上传至受托存储服务商<strong>阿里云对象存储（OSS，中国境内）</strong>，并经<strong>阿里云内容安全机审服务（DashScope）</strong>进行违规内容拦截，以生成附件预览并与后续工单关联。若你最终未提交工单，可直接在反馈页执行「删除我的全部反馈」或等待未关联附件按系统清理周期清除。</li>
+    <li><strong>3. 点击「提交」</strong>：向我们的反馈服务发送你填写的<strong>反馈正文</strong>、已上传附件引用以及<strong>选填的邮箱或微信号</strong>（仅用于回复你，留空也可提交）；服务端为防滥用与限流会记录请求访问 IP。</li>
+  </ul>
+  <p>由于上述反馈正文、图片与选填联系方式均关联到同一个本机随机反馈标识，我们在 Apple 隐私清单与 App Store 隐私标签中将该组反馈数据如实声明为「与您关联的数据（仅用于 App 功能，不用于广告追踪）」。</p>
+  <p>如需行使个人信息查询、复制、更正、删除或撤回同意等法定权利，请写信至 <a href="mailto:1558406139@qq.com">1558406139@qq.com</a>，我们将在核验必要信息后的 <strong>15 个工作日内</strong> 受理并回复；常见产品问题也可查阅 <a href="https://hs-qingzhi.github.io/support/eqtalk_support.html">知言技术支持页</a>。</p>
 
-        <div class="section">
-            <h2>八、第三方 SDK(统计与推送)</h2>
-            <p>为了解功能使用情况、衡量留存并持续改进产品,以及向你发送提醒通知,<strong>在你首次打开应用、在同意页选择「同意并继续」后</strong>(或之后在「我的」页打开「使用统计与推送」),我们会初始化由友盟同欣(北京)科技有限公司提供的友盟+ SDK。选择「不同意，直接使用」则不会初始化,也不会采集下面这些信息,且<strong>不影响使用</strong>:搜索、阅读、复制、购买与恢复购买、每日一句和内容更新都照常。</p>
-            <ul>
-                <li><strong>友盟统计(U-App)</strong>:采集一个匿名设备标识(IDFV 等由系统提供的设备标识,不含 IMEI 等硬件序列号)、设备型号、系统版本、屏幕分辨率、网络信息(联网方式、运营商、网络地址)、应用版本、界面语言,以及匿名使用事件,用于统计与留存分析;友盟会按网络地址推断省 / 市一级的大致地区,用于地域分布报表,不做精确定位。</li>
-                <li><strong>友盟推送(U-Push)</strong>:采集发送通知所需的设备推送标识(device token)和上述设备信息,用于向你推送提醒。</li>
-            </ul>
-            <p>匿名使用事件包括:搜索结果数(<strong>不上报你搜索的内容,也不上报字数</strong>)、打开了哪个情境、复制了哪条话术(条目编号、语气、来源)、付费页展示、购买与恢复购买的结果、每日通知是否被点开、提醒开关、评分邀请。每条事件另带界面语言、是否已买断、内容包版本和应用版本。</p>
-            <p><strong>随时撤回</strong>:在应用「我的」页关闭「使用统计与推送」即撤回同意。关闭后应用不再记录新的使用事件,并通知友盟 SDK 停止统计、取消推送注册;关闭前已记录、尚未发出的数据可能在本次使用中继续发送,<strong>从下次打开应用起完全停止</strong>(不再初始化友盟 SDK)。关闭之前已上报的数据按第六节处理。想恢复,再打开这个开关即可。</p>
-            <p><strong>旧版本说明</strong>:以上为 1.1 版起的做法。1.0.1 版仍需同意后才能使用,并会原样上报不超过话术索引关键词长度的短搜索词(更长的输入只上报字数);升级到 1.1 或更高版本后即按本节执行。</p>
-            <p>以上数据不包含你的姓名、手机号等真实身份信息,<strong>不会用于跨应用广告追踪</strong>,我们也不向友盟提供你的任何账号信息(知言没有账号体系)。友盟的隐私政策见 <a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a>;如需向友盟行使个人信息相关权利,可联系 Umeng_Legal@service.umeng.com,或使用友盟提供的退出页 <a href="https://outdip.umeng.com/opt_out.html" rel="noopener noreferrer">https://outdip.umeng.com/opt_out.html</a>。</p>
-        </div>
+  <h2>八、第三方 SDK（统计与推送）</h2>
+  <p>为评估产品体验、留存与在获授权后下发提醒通知，<strong>仅在你首次打开应用并在同意页点击「同意并继续」后</strong>（或之后在「我的」页手动开启「使用统计与推送」），我们才会初始化由<strong>友盟同欣（北京）科技有限公司</strong>提供的友盟+ SDK。选择「不同意，直接使用」则不会初始化，且全部核心功能照常可用。</p>
+  <ul>
+    <li><strong>友盟统计（U-App）</strong>：采集去标识化设备标识（如系统提供的 IDFV，不含硬件序列号）、设备型号、系统版本、屏幕分辨率、网络信息（联网方式、运营商、网络地址）、应用版本、界面语言及使用事件，并按网络地址推断省/市级地域报表（不做精确定位）。</li>
+    <li><strong>友盟推送（U-Push）</strong>：仅在你同时已同意本开关且开启每日提醒时注册，采集推送所需的设备推送标识（Device Token）及上述基础设备信息。</li>
+  </ul>
+  <p>使用事件包括：搜索结果数与是否命中标识（<strong>绝不上报搜索原文与字数</strong>）、打开的情境、复制的话术条目编号/语气/来源、付费页展示、购买与恢复结果、通知打开、提醒开关与评分请求；每条事件附带界面语言、是否已买断、内容包版本与应用版本。</p>
+  <p><strong>随时撤回同意</strong>：在应用「我的」页关闭「使用统计与推送」后，应用立即停止记录新的使用事件，并向友盟 SDK 发出停止统计与注销远程推送请求；因原生 SDK 缓存机制，完全停止采集与初始化自下次冷启动应用起生效。</p>
+  <p><strong>历史版本说明</strong>：以上不收集搜索内容的规则自 1.1 版本起执行；早期 1.0.1 版本曾上报简短搜索词，升级至 1.1 或 2.0 及以上版本后不再收集。如需就历史版本数据行使查询或删除权利，可通过第七节渠道联系我们或友盟。</p>
+  <p>友盟隐私政策见 <a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener noreferrer">https://www.umeng.com/page/policy</a>；如需向友盟行使相关权利，可联系 Umeng_Legal@service.umeng.com 或访问退出页 <a href="https://outdip.umeng.com/opt_out.html" target="_blank" rel="noopener noreferrer">https://outdip.umeng.com/opt_out.html</a>。</p>
 
-        <div class="section">
-            <h2>九、本政策的更新</h2>
-            <p>本政策如有更新,我们会修改本页的更新日期。若将来新增任何形式的数据收集,我们会在收集发生之前先更新本页,并同步更新 App Store 上的隐私标签。</p>
-        </div>
-    </div>
-</div>
+  <h2>九、本政策的更新与重新同意</h2>
+  <p>我们可能随产品功能或法律法规变化修订本政策并更新页面顶部日期。若个人信息处理目的、处理方式或收集的个人信息种类发生依法需要重新取得同意的变更，我们将在实际收集或变更生效前更新本政策、同步更新 App Store 隐私标签，并重新征得你的明示同意。</p>
+</main>
 </body>
 </html>
