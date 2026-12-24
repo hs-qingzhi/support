@@ -84,7 +84,7 @@
             color: #0C2129;
             font-size: 1.1rem;
             font-weight: 700;
-            margin: 24px 0 10px;
+            margin: 0 0 10px;
             padding-bottom: 7px;
             border-bottom: 2px solid #6FB6A8;
         }
@@ -95,29 +95,20 @@
             margin-bottom: 12px;
         }
 
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        .lead {
+            margin-bottom: 18px;
+        }
+
         .section {
             margin-bottom: 18px;
             background: #ece6dc;
             padding: 16px 18px;
             border-radius: 10px;
             border-left: 4px solid #6FB6A8;
-        }
-
-        ul {
-            margin: 10px 0 4px;
-            padding-left: 0;
-            list-style: none;
-        }
-
-        li {
-            margin-bottom: 10px;
-            padding: 11px 14px;
-            background: #F4EDE2;
-            border-radius: 8px;
-            border-left: 3px solid #E8A87C;
-            font-size: 0.93rem;
-            color: #2e4a52;
-            box-shadow: 0 1px 4px rgba(12, 33, 41, 0.06);
         }
 
         a {
@@ -128,6 +119,19 @@
 
         a:hover {
             color: #6FB6A8;
+        }
+
+        .footer-links {
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid #d9d0c3;
+            font-size: 0.88rem;
+            color: #3a5a63;
+            text-align: center;
+        }
+
+        .footer-links a {
+            margin: 0 8px;
         }
 
         @media (max-width: 600px) {
@@ -148,46 +152,54 @@
         </div>
 
         <div class="content">
-            <div class="update-date">Last updated: September 30, 2026</div>
+            <div class="update-date">Last updated: December 24, 2026</div>
 
-            <p>Ashore is a local-first habit companion. We keep data collection to the bare minimum as a design principle.</p>
+            <p class="lead">Ashore is a local-first habit companion. We keep data collection to the bare minimum as a design principle.</p>
 
             <div class="section">
                 <h2>1. What we store</h2>
-                <p>Your goals, check-in records, savings settings and reminder preferences are kept only on your own device. They are never uploaded to our servers. (Exception: when you choose to use Feedback, the content you submit is sent to our feedback server — see Section 7; we also integrate third-party analytics SDKs that, after you consent, collect limited anonymous information — see Section 8.)</p>
+                <p>Your goals, check-in records, savings settings, and reminder preferences are kept only on your own device. They are never uploaded to our servers. (Exception: when you choose to use Feedback, the content you submit is sent to our feedback server — see Section 7; we also integrate third-party analytics SDKs that, after you consent, collect limited anonymous information — see Section 8.)</p>
             </div>
 
             <div class="section">
                 <h2>2. What we don't collect</h2>
-                <p>We don't collect your name, phone number, email, contacts, photos, location, or any information that could identify you, and we include no third-party advertising SDKs. The Umeng analytics SDKs we integrate collect only anonymous usage and device information and are never used for cross-app advertising tracking — see Section 8. (Content, images and optional contact information you voluntarily submit through Feedback are an exception — see Section 7.)</p>
+                <p>We don't collect your name, phone number, email, contacts, photos, location, or any information that could identify you, and we include no third-party advertising SDKs. The Umeng analytics SDK we integrate collects only anonymous usage and device information and is never used for cross-app advertising tracking — see Section 8. (Content, images, and optional contact information you voluntarily submit through Feedback are an exception — see Section 7.)</p>
             </div>
 
             <div class="section">
-                <h2>3. About subscriptions</h2>
-                <p>When you buy a subscription, payment is handled by Apple; we never see your payment details. To confirm whether your Pro access is active, your device sends Apple's signed purchase record to our own server, which validates it with Apple and stores only the purchase identifiers Apple returns — never your name or payment details, and not tied to your real identity. See Apple's privacy policy for details.</p>
+                <h2>3. Purchases and subscription verification</h2>
+                <p>When you buy an auto-renewing subscription, purchase Lifetime Unlock, or tap Restore Purchases, payment is handled by Apple; we never see your payment details. To confirm whether your Ashore Pro access is active, your device sends Apple's signed transaction record to our server, which validates it with Apple and stores only the purchase identifiers Apple returns — never your name or payment details, and not tied to your real identity. See Apple's privacy policy for details.</p>
             </div>
 
             <div class="section">
                 <h2>4. Notifications</h2>
-                <p>The daily reminder is a local notification on your device, turned on by you, and its content passes through no server.</p>
+                <p>The daily reminder is a local notification on your device, turned on by you, and its content passes through no server. You can turn off reminders anytime in the app's Settings or in your device's system settings.</p>
             </div>
 
             <div class="section">
                 <h2>5. Your data is yours</h2>
-                <p>You can export all of your data anytime under Settings - Data, and you can delete a goal or uninstall the app to clear your local data. Export and backup are free forever and are never locked behind a subscription.</p>
+                <p>You can export all of your goals and tracking records anytime under Settings - Data (save as a backup file or copy backup text; lesson progress and general app preferences are not included in backups). You can also delete a goal or uninstall the app to clear local data. Export and backup are free forever and are never locked behind a subscription.</p>
             </div>
 
             <div class="section">
                 <h2>6. Contact us</h2>
-                <p>If you have any questions about privacy, you can reach us through the in-app feedback under Settings - About - Feedback &amp; contact.</p>
+                <p>If you have any questions about privacy or your data, you can email us directly at <a href="mailto:954964571@qq.com">954964571@qq.com</a> or reach us through the in-app feedback under Settings - About - Feedback &amp; contact.</p>
             </div>
+
             <div class="section">
                 <h2>7. Feedback</h2>
-                <p>When you use the feedback under Settings - About - Feedback &amp; contact, we collect and process the following solely to receive and handle your feedback, communicate with you, and improve our products: the feedback content, images and contact information (optional, stored encrypted) you provide; and, to help diagnose issues, your app version, OS version, device model, language, membership status, current page and an anonymous device identifier (which does not contain your real identity such as name or phone number); your access IP is also recorded at submission solely for abuse prevention and is not retained long-term. Data is stored on Alibaba Cloud (mainland China, Beijing); images are uploaded to Alibaba Cloud Object Storage (OSS) and machine-moderated by the Alibaba Cloud DashScope vision model to block non-compliant content. Images are kept for 12 months by default and text feedback for 12 months after the ticket is resolved, then cleared automatically; you can delete all of your feedback anytime on the feedback page. This channel is a private support ticket between you and the developer; its content is never shown publicly to other users.</p>
+                <p>When you use the feedback under Settings - About - Feedback &amp; contact, we collect and process the following solely to receive and handle your feedback, communicate with you, and improve our products: the feedback content, images, and contact information (optional, stored encrypted) you provide; and, to help diagnose issues, your app version, OS version, device model, language, membership status, current page, and an anonymous device identifier (which does not contain your real identity such as name or phone number); your access IP is also recorded at submission solely for abuse prevention and is not retained long-term. Data is stored on Alibaba Cloud (mainland China, Beijing); images are uploaded to Alibaba Cloud Object Storage (OSS) and machine-moderated by the Alibaba Cloud DashScope vision model to block non-compliant content. Images are kept for 12 months by default and text feedback for 12 months after the ticket is resolved, then cleared automatically; you can delete all of your feedback anytime on the feedback page. This channel is a private support ticket between you and the developer; its content is never shown publicly to other users.</p>
             </div>
+
             <div class="section">
                 <h2>8. Third-party SDKs (analytics)</h2>
-                <p>To understand how features are used, measure retention and keep improving the app, we integrate the Umeng+ SDK (provided by Umeng Tongxin (Beijing) Information Technology Co., Ltd., part of Alibaba Group) after you accept this policy: Umeng analytics (U-App, iOS and Android) collects anonymous usage and event data, app and OS version, device model, network type, and an anonymous device identifier, for statistics and retention analysis. None of this includes information that identifies you, such as your name or phone number, and it is never used for cross-app advertising tracking; the SDK is initialised only after you consent. You can turn off notifications anytime in system settings. Umeng's privacy policy: <a href="https://www.umeng.com/page/policy">https://www.umeng.com/page/policy</a>.</p>
+                <p>To understand how features are used, measure retention, and keep improving the app, we integrate the Umeng+ SDK (provided by Umeng Tongxin (Beijing) Information Technology Co., Ltd., part of Alibaba Group) after you accept this policy: Umeng analytics (U-App, iOS and Android) collects anonymous usage and event data, app and OS version, device model, network type, and an anonymous device identifier, for statistics and retention analysis. None of this includes information that identifies you, such as your name or phone number, and it is never used for cross-app advertising tracking; the SDK is initialized only after you consent. If you have questions about analytics or privacy, email us at <a href="mailto:954964571@qq.com">954964571@qq.com</a>. Umeng's privacy policy: <a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener">https://www.umeng.com/page/policy</a>.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="ashore_support_en.html">Support</a>
+                <a href="ashore_agreement_en.html">Terms of Use</a>
+                <a href="ashore_privacy.html">简体中文</a>
             </div>
         </div>
     </div>
