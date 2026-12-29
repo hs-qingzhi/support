@@ -168,11 +168,12 @@
                 <ul>
                     <li><strong>우멍 통계 서비스</strong>：APP 이용 상황 통계 및 성능 최적화에 사용됩니다. 서비스는 기기 정보(기기 모델, 운영체제 버전, 네트워크 유형, IP 주소 등)를 수집할 수 있지만, 귀하의 건강 데이터는 수집하지 않습니다.</li>
                     <li><strong>우멍 푸시 서비스</strong>：귀하에게 건강 알림 및 중요한 통지를 보내기 위해 사용되며, APNs／Push token 등 기기 식별 정보를 이용합니다.</li>
-                    <li><strong>알리바바 클라우드 ACCS 메시지 채널</strong>（패키지명 <code>com.taobao.accs</code>, 위 우멍 푸시 SDK에 내장）：푸시 상시 연결을 유지하여 건강 알림이 제때 도달하도록 합니다. 연결 가능 여부 판단 및 접속 지점 선택을 위해 <strong>네트워크 상태 정보</strong>（연결 상태, 네트워크 유형(Wi-Fi／이동통신), 로밍 여부）및 <strong>IP 주소</strong>를 읽습니다. 건강 데이터는 수집하지 않습니다.</li>
-                    <li><strong>Google 모바일 서비스(GMS, Google 제공)</strong>(<strong>위와 동일, iOS 판과 Google Play 판에서만 활성화</strong>)：Firebase 푸시의 기본 실행 환경을 제공합니다. <strong>설치된 앱 정보</strong>（서비스 가용성 판단을 위해 Google Play 스토어 구성요소 <code>com.android.vending</code>의 버전만 조회）및 기기 식별 정보를 읽습니다. <strong>본 서비스는 귀하가 본 개인정보 처리방침에 동의한 후에만 시작됩니다.</strong></li>
-                    <li><strong>바이두 OCR 서비스</strong>：건강 기기 화면의 데이터를 인식하여 데이터 입력 효율성을 높이기 위해 사용됩니다.</li>
+                    <li><strong>알리바바 클라우드 ACCS (중국 본토 Android 채널 전용) 메시지 채널</strong>（패키지명 <code>com.taobao.accs</code>, 위 우멍 푸시 SDK에 내장）：푸시 상시 연결을 유지하여 건강 알림이 제때 도달하도록 합니다. 연결 가능 여부 판단 및 접속 지점 선택을 위해 <strong>네트워크 상태 정보</strong>（연결 상태, 네트워크 유형(Wi-Fi／이동통신), 로밍 여부）및 <strong>IP 주소</strong>를 읽습니다. 건강 데이터는 수집하지 않습니다.</li>
+                    <li><strong>Google 모바일 서비스(GMS, Google 제공)</strong>(<strong>Android Google Play 버전에서만 활성화</strong>)：Firebase 푸시의 기본 실행 환경을 제공합니다. <strong>설치된 앱 정보</strong>（서비스 가용성 판단을 위해 Google Play 스토어 구성요소 <code>com.android.vending</code>의 버전만 조회）및 기기 식별 정보를 읽습니다. <strong>본 서비스는 귀하가 본 개인정보 처리방침에 동의한 후에만 시작됩니다.</strong></li>
+                    <li><strong>Google ML Kit Text Recognition</strong>은 기기에서 오프라인으로 문자를 인식합니다. 사진은 서버에 전송되지 않으며 제3자에게 제공되지 않습니다.</li>
                     <li><strong>Firebase(Google 제공)</strong>(<strong>iOS 판과 Google Play 판에서만 활성화. 화웨이·아너·샤오미·OPPO·vivo·응용보 등 중국 본토 Android 채널 판에서는 비활성화</strong>)：Firebase Cloud Messaging(푸시 알림) 및 Firebase Remote Config(원격 구성)를 포함합니다. 기기 식별 정보, IP 주소, 앱 설치 정보를 수집할 수 있습니다. <strong>본 서비스는 중국 본토 역외에서 처리되며, "1.5 개인정보의 국외 이전"을 참조하십시오.</strong></li>
-                    <li><strong>인앱 결제(Apple StoreKit / Google Play Billing)</strong>：구독 및 결제 처리를 위해 사용됩니다. 거래는 Apple 또는 Google이 직접 관리하며, 당사는 구독 상태와 만료일만 수신하고 귀하의 결제 정보에는 접근하지 않습니다.</li>
+                    <li><strong>인앱 결제(iOS: Apple StoreKit / Android Google Play: Google Play Billing)</strong>：구독 및 결제 처리를 위해 사용됩니다. 거래는 Apple 또는 Google이 직접 관리하며, 당사는 구독 상태와 만료일만 수신하고 귀하의 결제 정보에는 접근하지 않습니다.</li>
+                    <li>중국 본토 Android 채널에서는 Alipay로 일회성 결제를 하며 자동 갱신되지 않습니다. 회원권 구매 또는 복원 시에만 휴대전화 번호와 SMS 인증 코드가 필요합니다.</li>
                 </ul>
             </li>
             <li><span class="highlight">1.4 사용자 피드백 및 불만</span>：귀하는 APP의 "내 정보" 페이지의 "문제 피드백" 기능을 통해 피드백이나 불만을 제출할 수 있으며, 개인정보나 건강 데이터와 관련된 경우 개인정보 처리방침에 따라 엄격히 처리합니다.</li>
@@ -184,7 +185,7 @@
                     <li><strong>목적</strong>：푸시 알림 발송(Firebase Cloud Messaging), 버전 업데이트 등 원격 구성 취득(Firebase Remote Config).</li>
                     <li><strong>방법</strong>：Google이 국외 서버에서 수신·처리합니다.</li>
                     <li><strong>정보 종류</strong>：기기 식별 정보, IP 주소, 앱 설치 정보. <strong>귀하의 건강 데이터, 구성원 정보, 휴대전화 번호는 포함되지 않습니다.</strong></li>
-                    <li><strong>귀하의 권리</strong>：시스템 설정에서 알림 권한을 끄거나 앱을 삭제하여 위 국외 이전을 철회할 수 있습니다. 1558406139@qq.com 으로 중단을 요청하실 수도 있습니다.</li>
+                    <li><strong>귀하의 권리</strong>：시스템 설정에서 알림 권한을 끄거나 앱을 삭제하여 위 국외 이전을 철회할 수 있습니다. hs_qingzhi@163.com 으로 중단을 요청하실 수도 있습니다.</li>
                 </ul>
             </li>
         </ul>
@@ -220,7 +221,7 @@
                     <li><span class="highlight">4.1 열람 및 정정</span>
                         <ul>
                             <li><strong>건강 데이터</strong>："홈" 또는 각 기록 목록에서 혈압·혈당·혈중지질·BMI 기록을 눌러 열람하고 수정할 수 있습니다.</li>
-                            <li><strong>구성원 정보</strong>（이름·성별·생년월일·프로필 사진）："내 정보 → 구성원 관리 → 해당 구성원 행을 왼쪽으로 밀기 → 편집".</li>
+                            <li><strong>구성원 정보</strong>（이름·성별·나이·프로필 사진）："내 정보 → 구성원 관리 → 오른쪽 편집 버튼을 누르거나 왼쪽으로 밀어 편집 선택".</li>
                             <li><strong>데이터 사본</strong>："내 정보 → 기타 → 데이터 내보내기". 모든 건강 데이터를 JSON／CSV로 내보낼 수 있습니다.</li>
                         </ul>
                     </li>
@@ -230,26 +231,26 @@
                             <li><strong>구성원 및 전체 기록</strong>："내 정보 → 구성원 관리 → 해당 구성원 행을 왼쪽으로 밀기 → 삭제", <strong>즉시 적용</strong>됩니다.</li>
                             <li><strong>기기 내 전체 데이터</strong>：앱을 삭제하면 기기에 저장된 모든 건강 데이터가 삭제됩니다. 데이터는 서버로 전송되지 않으므로 삭제 후 당사가 보관하는 사본은 없습니다.</li>
                             <li><strong>피드백 내용 및 이미지</strong>："내 정보 → 기타 → 피드백 → 내 피드백".</li>
-                            <li>위 경로로 삭제가 어려운 경우 <strong>1558406139@qq.com</strong> 으로 연락 주시면 <strong>15 영업일 이내</strong>에 확인 후 처리해 드립니다.</li>
+                            <li>위 경로로 삭제가 어려운 경우 <strong>hs_qingzhi@163.com</strong> 으로 연락 주시면 <strong>15 영업일 이내</strong>에 확인 후 처리해 드립니다.</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.3 계정에 관하여</span>
                         <ul>
-                            <li><strong>본 앱에는 계정 체계가 없습니다.</strong> 가입이 필요 없고 휴대전화 번호를 수집하지 않으며 SMS 인증번호도 발송하지 않으므로 "계정 탈퇴"라는 절차 자체가 존재하지 않습니다.</li>
-                            <li>Premium 권한은 App Store／Google Play 계정에 귀속되며 당사와 무관합니다. 구독 확인·해지·환불은 해당 스토어의 구독 설정에서 진행해 주십시오.</li>
-                            <li>정보를 완전히 지우려면 앱을 삭제하시면 됩니다. 건강 데이터는 기기에만 존재하며 당사 서버에는 어떠한 사본도 없습니다.</li>
+                            <li>중국 본토 Android 채널에서는 Alipay로 일회성 결제를 하며 자동 갱신되지 않습니다. 회원권 구매 또는 복원 시에만 휴대전화 번호와 SMS 인증 코드가 필요합니다. 무료 기록에는 로그인이 필요 없습니다. 중국 본토 Android 채널에서는 내 정보 → 계정 관리 → 계정 삭제에서 SMS 인증을 하면 전화번호와 주문의 회원권 연결 정보가 삭제됩니다.</li>
+                            <li>iOS 및 Google Play 버전은 자체 계정이 없고 전화번호를 수집하지 않습니다. 구독, 취소 및 환불은 해당 스토어에서 관리합니다.</li>
+                            <li>건강 기록은 기기에만 저장되며 계정을 삭제해도 지워지지 않습니다.</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.4 동의 철회</span>
                         <ul>
-                            <li><strong>본 방침 전체에 대한 동의 철회</strong>：앱 삭제 시 철회로 간주합니다. 또는 <strong>1558406139@qq.com</strong> 으로 철회 의사를 알려 주시면 <strong>15 영업일 이내</strong>에 해당 처리를 중단합니다.</li>
-                            <li><strong>카메라 권한</strong>：기기 "설정 → 앱 → 康護 → 권한 → 카메라 → 끄기". 꺼도 수동 입력은 가능합니다.</li>
-                            <li><strong>알림 권한</strong>：기기 "설정 → 앱 → 康護 → 알림 → 끄기", 또는 "내 정보 → 건강 알림"에서 알림 끄기.</li>
+                            <li><strong>본 방침 전체에 대한 동의 철회</strong>：앱 삭제 시 철회로 간주합니다. 또는 <strong>hs_qingzhi@163.com</strong> 으로 철회 의사를 알려 주시면 <strong>15 영업일 이내</strong>에 해당 처리를 중단합니다.</li>
+                            <li><strong>카메라 권한</strong>：기기 "설정 → 앱 → VitaKeeper → 권한 → 카메라 → 끄기". 꺼도 수동 입력은 가능합니다.</li>
+                            <li><strong>알림 권한</strong>：기기 "설정 → 앱 → VitaKeeper → 알림 → 끄기", 또는 "내 정보 → 건강 알림"에서 알림 끄기.</li>
                             <li>철회는 철회 이전에 동의를 근거로 이루어진 처리의 효력에 영향을 주지 않습니다. 개별 권한을 철회하면 해당 기능을 사용할 수 없게 되지만, APP의 기본인 기기 내 건강 기록 기능에는 영향이 없습니다.</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.5 응답 기한</span>：APP 내에서 직접 수행할 수 있는 정정·삭제 요청은 <strong>즉시 적용</strong>됩니다. 수동 처리가 필요한 요청（이메일로 접수된 삭제·동의 철회·사본 요청 포함）은 <strong>접수일로부터 15 영업일 이내</strong>에 확인·처리 및 회신할 것을 약속합니다.</li>
-                    <li><span class="highlight">4.6 불만 제기</span>：당사의 개인정보 처리로 권리가 침해되었다고 판단되시면 "내 정보 → 기타 → 피드백" 또는 <strong>1558406139@qq.com</strong> 으로 제기해 주십시오. <strong>15 영업일 이내</strong>에 회신합니다. 회신에 만족하지 못하시는 경우 관할 감독기관에 신고하거나 관할 법원에 소를 제기할 수 있습니다.</li>
+                    <li><span class="highlight">4.6 불만 제기</span>：당사의 개인정보 처리로 권리가 침해되었다고 판단되시면 "내 정보 → 기타 → 피드백" 또는 <strong>hs_qingzhi@163.com</strong> 으로 제기해 주십시오. <strong>15 영업일 이내</strong>에 회신합니다. 회신에 만족하지 못하시는 경우 관할 감독기관에 신고하거나 관할 법원에 소를 제기할 수 있습니다.</li>
                     <li><span class="highlight">4.7 미성년자</span>：만 14세 미만 아동에 대해서는 별도의 처리 규칙을 두고 있습니다. <strong>「미성년자 개인정보 보호 규칙」</strong>을 참조하십시오: <a href="https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_en.html">https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_en.html</a>（"내 정보 → 기타 → 미성년자 개인정보 처리방침"에서도 확인할 수 있습니다）.</li>
                 </ul>
             </div>

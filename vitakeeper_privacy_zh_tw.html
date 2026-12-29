@@ -168,11 +168,12 @@
                 <ul>
                     <li><strong>友盟統計服務</strong>：用於APP使用情況統計和性能優化。服務可能收集設備信息（設備型號、操作系統版本、網路類型、IP 位址），但不會收集您的健康數據。</li>
                     <li><strong>友盟推送服務</strong>：用於向您發送健康提醒和重要通知，使用 APNs／Push token 等裝置識別資訊。</li>
-                    <li><strong>阿里雲訊息通道 ACCS</strong>（套件名 <code>com.taobao.accs</code>，由上述友盟推送 SDK 內嵌整合）：用於維持推播長連線、確保健康提醒能及時送達。為判斷連線可用性與選擇接入點，該通道會讀取<strong>網路狀態資訊</strong>（網路連線狀態、網路類型如 Wi-Fi／行動網路、是否漫遊）及 <strong>IP 位址</strong>。不收集您的健康數據。</li>
-                    <li><strong>Google 行動服務（GMS，Google 提供）</strong>（<strong>同上，僅 iOS 版與 Google Play 版啟用</strong>）：為 Firebase 推播提供基礎執行環境。會讀取<strong>已安裝應用資訊</strong>（僅查詢 Google Play 商店元件 <code>com.android.vending</code> 的版本，用於判斷服務可用性）及裝置識別資訊。<strong>該服務僅在您同意本隱私政策後才會被啟動。</strong></li>
+                    <li><strong>阿里雲訊息通道 ACCS (僅中國大陸 Android 通路)</strong>（套件名 <code>com.taobao.accs</code>，由上述友盟推送 SDK 內嵌整合）：用於維持推播長連線、確保健康提醒能及時送達。為判斷連線可用性與選擇接入點，該通道會讀取<strong>網路狀態資訊</strong>（網路連線狀態、網路類型如 Wi-Fi／行動網路、是否漫遊）及 <strong>IP 位址</strong>。不收集您的健康數據。</li>
+                    <li><strong>Google 行動服務（GMS，Google 提供）</strong>（<strong>僅 Android Google Play 版啟用</strong>）：為 Firebase 推播提供基礎執行環境。會讀取<strong>已安裝應用資訊</strong>（僅查詢 Google Play 商店元件 <code>com.android.vending</code> 的版本，用於判斷服務可用性）及裝置識別資訊。<strong>該服務僅在您同意本隱私政策後才會被啟動。</strong></li>
                     <li><strong>裝置端文字辨識（Google ML Kit Text Recognition）</strong>：用於辨識血壓計、血糖儀等健康裝置螢幕及健檢報告上的數據。<strong>辨識全程在您的裝置本機完成，照片不會上傳至任何伺服器，也不會提供給任何第三方</strong>。</li>
                     <li><strong>Firebase（Google 提供）</strong>（<strong>僅 iOS 版與 Google Play 版啟用；華為、榮耀、小米、OPPO、vivo、應用寶等中國大陸安卓通路包不啟用</strong>）：包括 Firebase Cloud Messaging（推送通知）和 Firebase Remote Config（遠程配置）。可能收集設備識別信息、IP 位址和 App 安裝信息。<strong>該服務由境外主體處理，涉及個人資料跨境提供，詳見「1.5 個人資料的跨境提供」。</strong></li>
-                    <li><strong>App 內購買（Apple StoreKit / Google Play Billing）</strong>：用於處理訂閱與支付。交易由 Apple 或 Google 直接管理；我們僅接收訂閱狀態和到期時間，不接觸您的支付憑據。</li>
+                    <li><strong>App 內購買（iOS: Apple StoreKit / Android Google Play: Google Play Billing）</strong>：用於處理訂閱與支付。交易由 Apple 或 Google 直接管理；我們僅接收訂閱狀態和到期時間，不接觸您的支付憑據。</li>
+                    <li>中國大陸 Android 通路使用支付寶（Alipay）一次性付款，到期不自動續訂。僅購買或恢復會員時需手機號碼及簡訊驗證碼。</li>
                 </ul>
             </li>
             <li><span class="highlight">1.4 用戶反饋與投訴</span>：您可以在APP「我的」頁面中的「問題反饋」功能提交反饋或投訴，涉及個人信息或健康數據時，我們會嚴格按照隱私政策處理。</li>
@@ -184,7 +185,7 @@
                     <li><strong>處理目的</strong>：下發推播通知（Firebase Cloud Messaging）、取得版本更新等遠端設定（Firebase Remote Config）。</li>
                     <li><strong>處理方式</strong>：由 Google 在其境外伺服器接收並處理。</li>
                     <li><strong>個人資料種類</strong>：裝置識別資訊、IP 位址、App 安裝資訊。<strong>不包含您的健康數據、成員資料與手機號碼。</strong></li>
-                    <li><strong>您的權利</strong>：您可透過在系統設定中關閉通知權限或解除安裝 App 撤回上述跨境提供；也可寄送電子郵件至 1558406139@qq.com 要求我們停止。</li>
+                    <li><strong>您的權利</strong>：您可透過在系統設定中關閉通知權限或解除安裝 App 撤回上述跨境提供；也可寄送電子郵件至 hs_qingzhi@163.com 要求我們停止。</li>
                 </ul>
             </li>
         </ul>
@@ -222,7 +223,7 @@
                     <li><span class="highlight">4.1 查閱與更正</span>
                         <ul>
                             <li><strong>健康數據</strong>：在「首頁」或各記錄清單中點選任一筆血壓、血糖、血脂、BMI 記錄即可查閱並修改。</li>
-                            <li><strong>成員資料</strong>（姓名、性別、生日、大頭貼）：「我的 → 成員管理 → 左滑該成員 → 編輯」。</li>
+                            <li><strong>成員資料</strong>（姓名、性別、年齡、大頭貼）：「我的 → 成員管理 → 點選成員右側的編輯按鈕或左滑選擇編輯」。</li>
                             <li><strong>資料副本</strong>：「我的 → 其他 → 匯出資料」，可將您的全部健康數據以 JSON／CSV 匯出留存。</li>
                         </ul>
                     </li>
@@ -232,26 +233,26 @@
                             <li><strong>成員及其全部記錄</strong>：「我的 → 成員管理 → 左滑該成員 → 刪除」，<strong>即時生效</strong>。</li>
                             <li><strong>全部本機資料</strong>：解除安裝 APP 即刪除裝置上的全部健康數據。由於資料不上傳伺服器，解除安裝後我方不留存任何副本。</li>
                             <li><strong>回饋內容與圖片</strong>：「我的 → 其他 → 意見回饋 → 我的回饋」。</li>
-                            <li>若您透過上述入口無法完成刪除，可寄送電子郵件至 <strong>1558406139@qq.com</strong>，我們將在 <strong>15 個工作日</strong>內查核並完成處理。</li>
+                            <li>若您透過上述入口無法完成刪除，可寄送電子郵件至 <strong>hs_qingzhi@163.com</strong>，我們將在 <strong>15 個工作日</strong>內查核並完成處理。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.3 關於帳號</span>
                         <ul>
-                            <li><strong>本 APP 不設帳號體系</strong>，不需要註冊、不收集手機號碼、不發送簡訊驗證碼，因此不存在「註銷帳號」這項操作。</li>
-                            <li>會員權益由 App Store／Google Play 帳戶持有，與本 APP 無關；訂閱的查看、取消與退款請在對應商店的訂閱管理中進行。</li>
-                            <li>如需徹底清除您的資料，解除安裝 APP 即可——您的健康數據僅存於本機，我方伺服器不留存任何副本。</li>
+                            <li>中國大陸 Android 通路使用支付寶（Alipay）一次性付款，到期不自動續訂。僅購買或恢復會員時需手機號碼及簡訊驗證碼。免費記錄無須登入。中國大陸 Android 通路可在「我的 → 帳號管理 → 註銷帳號」以簡訊驗證碼註銷，刪除手機號碼與訂單的會員綁定資料。</li>
+                            <li>iOS 與 Google Play 版不設應用程式帳號、不蒐集手機號碼。訂閱、取消與退款由對應商店管理。</li>
+                            <li>健康記錄僅儲存於本機，註銷帳號不會清除本機記錄。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.4 撤回同意</span>
                         <ul>
-                            <li><strong>撤回對本隱私政策的整體同意</strong>：解除安裝 APP 即視為撤回；或寄送電子郵件至 <strong>1558406139@qq.com</strong> 聲明撤回，我們將在 <strong>15 個工作日</strong>內停止對應處理活動。</li>
+                            <li><strong>撤回對本隱私政策的整體同意</strong>：解除安裝 APP 即視為撤回；或寄送電子郵件至 <strong>hs_qingzhi@163.com</strong> 聲明撤回，我們將在 <strong>15 個工作日</strong>內停止對應處理活動。</li>
                             <li><strong>撤回相機權限</strong>：手機「系統設定 → 應用程式 → 康護 → 權限 → 相機 → 關閉」，關閉後仍可手動輸入資料。</li>
                             <li><strong>撤回通知權限</strong>：手機「系統設定 → 應用程式 → 康護 → 通知 → 關閉」，或在「我的 → 健康提醒」中關閉提醒。</li>
                             <li>撤回同意不影響撤回前基於您的同意已進行的個人資料處理活動的效力。撤回部分授權可能導致相應功能不可用，但不影響 APP 基礎的本機健康記錄功能。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.5 回應時限承諾</span>：對於 APP 內可直接操作的更正與刪除請求，均<strong>即時生效</strong>；對於需人工處理的請求（含以電子郵件提交的刪除、撤回同意、查閱副本請求），我們承諾在<strong>收到請求之日起 15 個工作日內</strong>完成查核與處理並向您回覆結果。</li>
-                    <li><span class="highlight">4.6 申訴與檢舉</span>：如您認為我們的個人資料處理行為損害了您的合法權益，可透過「我的 → 其他 → 意見回饋」提交，或寄送電子郵件至 <strong>1558406139@qq.com</strong>，我們將在 <strong>15 個工作日</strong>內答覆。若您對答覆不滿意，可向主管機關申訴檢舉，或向有管轄權的法院提起訴訟。</li>
+                    <li><span class="highlight">4.6 申訴與檢舉</span>：如您認為我們的個人資料處理行為損害了您的合法權益，可透過「我的 → 其他 → 意見回饋」提交，或寄送電子郵件至 <strong>hs_qingzhi@163.com</strong>，我們將在 <strong>15 個工作日</strong>內答覆。若您對答覆不滿意，可向主管機關申訴檢舉，或向有管轄權的法院提起訴訟。</li>
                     <li><span class="highlight">4.7 未成年人</span>：我們為未滿 14 歲的兒童訂定了專門的個人資料處理規則，詳見<strong>《康護 APP 未成年人個人資料保護規則》</strong>：<a href="https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_zh_tw.html">https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_zh_tw.html</a>（也可在「我的 → 其他 → 未成年人隱私政策」中查看）。</li>
                 </ul>
             </div>

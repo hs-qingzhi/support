@@ -168,11 +168,12 @@
                 <ul>
                     <li><strong>友盟統計サービス</strong>：APP利用状況統計とパフォーマンス最適化に使用されます。サービスはデバイス情報（デバイスモデル、オペレーティングシステムバージョン、ネットワークタイプ、IPアドレス）を収集する場合がありますが、お客様の健康データは収集しません。</li>
                     <li><strong>友盟プッシュサービス</strong>：お客様に健康リマインダーと重要な通知を送信するために使用され、APNs／Push token 等のデバイス識別情報を利用します。</li>
-                    <li><strong>Alibaba Cloud ACCS メッセージチャネル</strong>（パッケージ名 <code>com.taobao.accs</code>、上記の友盟プッシュ SDK に内蔵）：プッシュの常時接続を維持し、健康リマインダーを遅延なく届けるために使用されます。接続可否の判定と接続先の選択のため、<strong>ネットワーク状態情報</strong>（接続状態、ネットワーク種別（Wi-Fi／モバイル）、ローミング有無）および <strong>IP アドレス</strong>を読み取ります。健康データは収集しません。</li>
-                    <li><strong>Google モバイル サービス（GMS、Google 提供）</strong>（<strong>同上、iOS 版と Google Play 版でのみ有効</strong>）：Firebase プッシュの実行基盤を提供します。<strong>インストール済みアプリ情報</strong>（サービス可用性を判定するため Google Play ストア コンポーネント <code>com.android.vending</code> のバージョンのみを照会）およびデバイス識別情報を読み取ります。<strong>本サービスはお客様が本プライバシーポリシーに同意された後にのみ起動します。</strong></li>
+                    <li><strong>Alibaba Cloud ACCS (中国本土の Android 版のみ) メッセージチャネル</strong>（パッケージ名 <code>com.taobao.accs</code>、上記の友盟プッシュ SDK に内蔵）：プッシュの常時接続を維持し、健康リマインダーを遅延なく届けるために使用されます。接続可否の判定と接続先の選択のため、<strong>ネットワーク状態情報</strong>（接続状態、ネットワーク種別（Wi-Fi／モバイル）、ローミング有無）および <strong>IP アドレス</strong>を読み取ります。健康データは収集しません。</li>
+                    <li><strong>Google モバイル サービス（GMS、Google 提供）</strong>（<strong>Android の Google Play 版でのみ有効</strong>）：Firebase プッシュの実行基盤を提供します。<strong>インストール済みアプリ情報</strong>（サービス可用性を判定するため Google Play ストア コンポーネント <code>com.android.vending</code> のバージョンのみを照会）およびデバイス識別情報を読み取ります。<strong>本サービスはお客様が本プライバシーポリシーに同意された後にのみ起動します。</strong></li>
                     <li><strong>オンデバイス文字認識（Google ML Kit Text Recognition）</strong>：血圧計・血糖計などの健康デバイスの画面や健康診断結果の数値を読み取るために使用されます。<strong>認識はすべてお客様の端末内で完結し、写真がサーバーへ送信されることも第三者へ提供されることもありません。</strong></li>
                     <li><strong>Firebase（Google提供）</strong>（<strong>iOS 版と Google Play 版でのみ有効。華為・栄耀・小米・OPPO・vivo・応用宝等の中国本土向け Android チャネル版では無効</strong>）：Firebase Cloud Messaging（プッシュ通知）およびFirebase Remote Config（リモート設定）を含みます。デバイス識別情報、IPアドレス、アプリのインストール情報を収集する場合があります。<strong>本サービスは中国本土域外で処理されます。「1.5 個人情報の越境提供」をご参照ください。</strong></li>
-                    <li><strong>アプリ内課金（Apple StoreKit / Google Play Billing）</strong>：サブスクリプションと決済の処理に使用されます。取引はAppleまたはGoogleが直接管理し、当社はサブスクリプションのステータスと有効期限のみを受け取り、お客様の支払い情報にはアクセスしません。</li>
+                    <li><strong>アプリ内課金（iOS: Apple StoreKit / Android Google Play: Google Play Billing）</strong>：サブスクリプションと決済の処理に使用されます。取引はAppleまたはGoogleが直接管理し、当社はサブスクリプションのステータスと有効期限のみを受け取り、お客様の支払い情報にはアクセスしません。</li>
+                    <li>中国本土の Android 版は Alipay（支付宝）による一括払いで、自動更新はありません。会員権の購入・復元時のみ電話番号と SMS 認証コードが必要です。</li>
                 </ul>
             </li>
             <li><span class="highlight">1.4 ユーザーフィードバックと苦情</span>：お客様はAPPの「マイ」ページの「問題フィードバック」機能を通じてフィードバックや苦情を提出することができ、個人情報や健康データに関わる場合は、プライバシーポリシーに従って厳格に処理いたします。</li>
@@ -184,7 +185,7 @@
                     <li><strong>目的</strong>：プッシュ通知の配信（Firebase Cloud Messaging）、バージョン更新等のリモート設定の取得（Firebase Remote Config）。</li>
                     <li><strong>方法</strong>：Google が域外のサーバーで受領し処理します。</li>
                     <li><strong>情報の種類</strong>：デバイス識別情報、IP アドレス、アプリのインストール情報。<strong>お客様の健康データ、メンバー情報、電話番号は含まれません。</strong></li>
-                    <li><strong>お客様の権利</strong>：システム設定で通知権限をオフにする、またはアプリをアンインストールすることで上記の越境提供を撤回できます。1558406139@qq.com 宛のご連絡でも停止を求められます。</li>
+                    <li><strong>お客様の権利</strong>：システム設定で通知権限をオフにする、またはアプリをアンインストールすることで上記の越境提供を撤回できます。hs_qingzhi@163.com 宛のご連絡でも停止を求められます。</li>
                 </ul>
             </li>
         </ul>
@@ -220,7 +221,7 @@
                     <li><span class="highlight">4.1 開示・訂正</span>
                         <ul>
                             <li><strong>健康データ</strong>：「ホーム」または各記録一覧で、血圧・血糖・血中脂質・BMI の任意の記録をタップして確認・修正できます。</li>
-                            <li><strong>メンバー情報</strong>（氏名・性別・生年月日・アイコン）：「マイ → メンバー管理 → 該当メンバーを左にスワイプ → 編集」。</li>
+                            <li><strong>メンバー情報</strong>（氏名・性別・年齢・アイコン）：「マイ → メンバー管理 → 右側の編集ボタンをタップ、または左にスワイプして編集を選択」。</li>
                             <li><strong>データの写し</strong>：「マイ → その他 → データをエクスポート」。すべての健康データを JSON／CSV で書き出せます。</li>
                         </ul>
                     </li>
@@ -230,26 +231,26 @@
                             <li><strong>メンバーと全記録</strong>：「マイ → メンバー管理 → 該当メンバーを左にスワイプ → 削除」。<strong>即時反映</strong>されます。</li>
                             <li><strong>端末内の全データ</strong>：アプリをアンインストールすると端末内の健康データはすべて削除されます。データはサーバーへ送信されないため、アンインストール後に当社が保持する写しはありません。</li>
                             <li><strong>フィードバックと画像</strong>：「マイ → その他 → フィードバック → マイフィードバック」。</li>
-                            <li>上記の導線で削除できない場合は <strong>1558406139@qq.com</strong> までご連絡ください。<strong>15 営業日以内</strong>に確認のうえ対応いたします。</li>
+                            <li>上記の導線で削除できない場合は <strong>hs_qingzhi@163.com</strong> までご連絡ください。<strong>15 営業日以内</strong>に確認のうえ対応いたします。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.3 アカウントについて</span>
                         <ul>
-                            <li><strong>本アプリにアカウント機能はありません。</strong>登録は不要で、電話番号の収集も SMS 認証コードの送信も行わないため、「アカウントの削除」という操作自体が存在しません。</li>
-                            <li>Premium の権利は App Store／Google Play のアカウントに紐付いており、当社とは無関係です。サブスクリプションの確認・解約・返金は各ストアのサブスクリプション設定で行ってください。</li>
-                            <li>情報を完全に消去するには、アプリをアンインストールしてください。健康データは端末内にのみ存在し、当社サーバーに写しはありません。</li>
+                            <li>中国本土の Android 版は Alipay（支付宝）による一括払いで、自動更新はありません。会員権の購入・復元時のみ電話番号と SMS 認証コードが必要です。 無料の記録にログインは不要です。中国本土の Android 版では「マイ → アカウント管理 → アカウント削除」で SMS 認証を行うと、電話番号と注文の会員紐付け情報を削除できます。</li>
+                            <li>iOS 版と Google Play 版にはアプリ独自のアカウントがなく、電話番号は収集しません。購読・解約・返金は各ストアで管理します。</li>
+                            <li>健康記録は端末内にのみ保存され、アカウントを削除しても消えません。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.4 同意の撤回</span>
                         <ul>
-                            <li><strong>本ポリシー全体への同意の撤回</strong>：アプリのアンインストールをもって撤回とみなします。または <strong>1558406139@qq.com</strong> 宛に撤回のご連絡をいただければ、<strong>15 営業日以内</strong>に該当する取扱いを停止します。</li>
-                            <li><strong>カメラ権限</strong>：端末の「設定 → アプリ → 康護 → 権限 → カメラ → オフ」。オフでも手入力は可能です。</li>
-                            <li><strong>通知権限</strong>：端末の「設定 → アプリ → 康護 → 通知 → オフ」、または「マイ → 健康リマインダー」でリマインダーをオフ。</li>
+                            <li><strong>本ポリシー全体への同意の撤回</strong>：アプリのアンインストールをもって撤回とみなします。または <strong>hs_qingzhi@163.com</strong> 宛に撤回のご連絡をいただければ、<strong>15 営業日以内</strong>に該当する取扱いを停止します。</li>
+                            <li><strong>カメラ権限</strong>：端末の「設定 → アプリ → VitaKeeper → 権限 → カメラ → オフ」。オフでも手入力は可能です。</li>
+                            <li><strong>通知権限</strong>：端末の「設定 → アプリ → VitaKeeper → 通知 → オフ」、または「マイ → 健康リマインダー」でリマインダーをオフ。</li>
                             <li>撤回は、撤回前に同意に基づいて行われた取扱いの適法性に影響しません。個別の権限を撤回すると該当機能はご利用いただけなくなりますが、APP の基本である端末内の健康記録機能には影響しません。</li>
                         </ul>
                     </li>
                     <li><span class="highlight">4.5 対応期限</span>：APP 内で直接操作できる訂正・削除は<strong>即時反映</strong>されます。人的対応を要するご請求（メールでの削除・同意撤回・写しの請求を含む）については、<strong>受領日から 15 営業日以内</strong>に確認・対応のうえご回答することをお約束します。</li>
-                    <li><span class="highlight">4.6 苦情申立て</span>：当社の個人情報の取扱いによりお客様の権利が侵害されたとお考えの場合は、「マイ → その他 → フィードバック」または <strong>1558406139@qq.com</strong> よりお申し出ください。<strong>15 営業日以内</strong>にご回答します。回答にご納得いただけない場合は、所管の監督機関への申立て、または管轄裁判所への提訴が可能です。</li>
+                    <li><span class="highlight">4.6 苦情申立て</span>：当社の個人情報の取扱いによりお客様の権利が侵害されたとお考えの場合は、「マイ → その他 → フィードバック」または <strong>hs_qingzhi@163.com</strong> よりお申し出ください。<strong>15 営業日以内</strong>にご回答します。回答にご納得いただけない場合は、所管の監督機関への申立て、または管轄裁判所への提訴が可能です。</li>
                     <li><span class="highlight">4.7 未成年者</span>：14 歳未満のお子様については専門の取扱規則を定めています。<strong>「未成年者の個人情報保護規則」</strong>をご参照ください：<a href="https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_en.html">https://hs-qingzhi.github.io/support/vitakeeper_minor_privacy_en.html</a>（「マイ → その他 → 未成年者プライバシーポリシー」からも閲覧できます）。</li>
                 </ul>
             </div>
