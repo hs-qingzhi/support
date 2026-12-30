@@ -48,7 +48,7 @@
 
         .header h1 {
             font-size: 1.65rem;
-            font-weight: 700;
+            font-weight: 600;
             letter-spacing: 0.02em;
             margin-bottom: 8px;
             position: relative;
@@ -83,7 +83,7 @@
         h2 {
             color: #0C2129;
             font-size: 1.1rem;
-            font-weight: 700;
+            font-weight: 600;
             margin: 0 0 10px;
             padding-bottom: 7px;
             border-bottom: 2px solid #6FB6A8;
@@ -152,23 +152,23 @@
         </div>
 
         <div class="content">
-            <div class="update-date">Last updated: December 24, 2026</div>
+            <div class="update-date">Last updated: December 28, 2026</div>
 
             <p class="lead">Ashore is a local-first habit companion. We keep data collection to the bare minimum as a design principle.</p>
 
             <div class="section">
                 <h2>1. What we store</h2>
-                <p>Your goals, check-in records, savings settings, and reminder preferences are kept only on your own device. They are never uploaded to our servers. (Exception: when you choose to use Feedback, the content you submit is sent to our feedback server — see Section 7; we also integrate third-party analytics SDKs that, after you consent, collect limited anonymous information — see Section 8.)</p>
+                <p>Your goals, check-in records, savings settings and reminder preferences stay on this device. We do not upload your check-in records. Purchase verification, feedback you submit and analytics you enable send information to the relevant services, as described in sections 3, 7 and 8.</p>
             </div>
 
             <div class="section">
                 <h2>2. What we don't collect</h2>
-                <p>We don't collect your name, phone number, email, contacts, photos, location, or any information that could identify you, and we include no third-party advertising SDKs. The Umeng analytics SDK we integrate collects only anonymous usage and device information and is never used for cross-app advertising tracking — see Section 8. (Content, images, and optional contact information you voluntarily submit through Feedback are an exception — see Section 7.)</p>
+                <p>We do not access your contacts, location or calendar entries from other apps. Ashore includes no advertising SDKs. You may choose to include images and contact details in feedback. Purchase verification and analytics use identifiers and other information that are not completely anonymous.</p>
             </div>
 
             <div class="section">
                 <h2>3. Purchases and subscription verification</h2>
-                <p>When you buy an auto-renewing subscription, purchase Lifetime Unlock, or tap Restore Purchases, payment is handled by Apple; we never see your payment details. To confirm whether your Ashore Pro access is active, your device sends Apple's signed transaction record to our server, which validates it with Apple and stores only the purchase identifiers Apple returns — never your name or payment details, and not tied to your real identity. See Apple's privacy policy for details.</p>
+                <p>We verify auto-renewing subscriptions, one-time Lifetime purchases and restored purchases. Apple handles payments. To verify Pro access, your device sends transaction records signed by Apple to our server. We verify them with Apple and store purchase identifiers and entitlement status without collecting your name or payment details. Apple processes payment and account information under its privacy policy.</p>
             </div>
 
             <div class="section">
@@ -178,7 +178,7 @@
 
             <div class="section">
                 <h2>5. Your data is yours</h2>
-                <p>You can export all of your goals and tracking records anytime under Settings - Data (save as a backup file or copy backup text; lesson progress and general app preferences are not included in backups). You can also delete a goal or uninstall the app to clear local data. Export and backup are free forever and are never locked behind a subscription.</p>
+                <p>In Settings → Data, you can export all goals and check-in records as a backup file or copy them as text. Backups exclude course reading progress and global preferences. You can delete a goal or uninstall the app to clear the corresponding local data. Export and backup are always free and never require a subscription.</p>
             </div>
 
             <div class="section">
@@ -188,12 +188,14 @@
 
             <div class="section">
                 <h2>7. Feedback</h2>
-                <p>When you use the feedback under Settings - About - Feedback &amp; contact, we collect and process the following solely to receive and handle your feedback, communicate with you, and improve our products: the feedback content, images, and contact information (optional, stored encrypted) you provide; and, to help diagnose issues, your app version, OS version, device model, language, membership status, current page, and an anonymous device identifier (which does not contain your real identity such as name or phone number); your access IP is also recorded at submission solely for abuse prevention and is not retained long-term. Data is stored on Alibaba Cloud (mainland China, Beijing); images are uploaded to Alibaba Cloud Object Storage (OSS) and machine-moderated by the Alibaba Cloud DashScope vision model to block non-compliant content. Images are kept for 12 months by default and text feedback for 12 months after the ticket is resolved, then cleared automatically; you can delete all of your feedback anytime on the feedback page. This channel is a private support ticket between you and the developer; its content is never shown publicly to other users.</p>
+                <p>When you use the feedback under Settings - About - Feedback &amp; contact, we collect and process the following solely to receive and handle your feedback, communicate with you, and improve our products: the feedback content, images, and contact information (optional, stored encrypted) you provide; and, to help troubleshoot issues, your app version, OS version, device model, language, membership status, current page, and an anonymous device identifier (which does not contain your real identity such as name or phone number); your access IP is also recorded at submission solely for abuse prevention and is not retained long-term. Data is stored on Alibaba Cloud (mainland China, Beijing); images are uploaded to Alibaba Cloud Object Storage (OSS) and machine-moderated by the Alibaba Cloud DashScope vision model to block non-compliant content. Images are kept for 12 months by default and text feedback for 12 months after the ticket is resolved, then cleared automatically; you can delete all of your feedback anytime on the feedback page. This channel is a private support ticket between you and the developer; its content is never shown publicly to other users.</p>
             </div>
 
             <div class="section">
                 <h2>8. Third-party SDKs (analytics)</h2>
-                <p>To understand how features are used, measure retention, and keep improving the app, we integrate the Umeng+ SDK (provided by Umeng Tongxin (Beijing) Information Technology Co., Ltd., part of Alibaba Group) after you accept this policy: Umeng analytics (U-App, iOS and Android) collects anonymous usage and event data, app and OS version, device model, network type, and an anonymous device identifier, for statistics and retention analysis. None of this includes information that identifies you, such as your name or phone number, and it is never used for cross-app advertising tracking; the SDK is initialized only after you consent. If you have questions about analytics or privacy, email us at <a href="mailto:954964571@qq.com">954964571@qq.com</a>. Umeng's privacy policy: <a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener">https://www.umeng.com/page/policy</a>.</p>
+                <p>Only when you enable analytics does Umeng U-App (iOS and Android), provided by Umeng Tongxin (Beijing) Technology Co., Ltd., process usage events, app and OS versions, device model, network type, IP address and device identifiers (such as UMID and, on iOS, IDFV) to measure feature use and retention. These identifiers can link activity on the same device. We do not send goal names, check-in records, feedback or contact details to the analytics service or use analytics data for ad tracking.</p>
+                <p>In version 2.0.2 or later, you can choose “Use basic features only (analytics off)” at first launch or turn analytics on or off at any time in Settings → About → Usage analytics. Ashore stops reporting usage events as soon as you turn analytics off. After you turn analytics off and restart Ashore, the iOS app does not initialize the Umeng SDK or report any analytics events.</p>
+                <p>See <a href="https://www.umeng.com/page/policy" target="_blank" rel="noopener">Umeng’s privacy policy</a>. If you have questions, email us at <a href="mailto:954964571@qq.com">954964571@qq.com</a>.</p>
             </div>
 
             <div class="footer-links">
